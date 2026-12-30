@@ -1,0 +1,13 @@
+name: Caller (two levels, like a preflight consumer)
+on:
+  workflow_dispatch:
+    inputs:
+      enable:
+        type: boolean
+        default: false
+permissions: {}
+jobs:
+  preflight:
+    uses: ./.github/workflows/orchestrator.yml
+    with:
+      enable: ${{ inputs.enable }}

@@ -1,0 +1,16 @@
+name: Direct (one level, conditional call)
+on:
+  workflow_dispatch:
+    inputs:
+      enable:
+        type: boolean
+        default: false
+permissions: {}
+jobs:
+  always:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "direct ran"
+  optional:
+    if: ${{ inputs.enable }}
+    uses: ./.github/workflows/unlisted.yml

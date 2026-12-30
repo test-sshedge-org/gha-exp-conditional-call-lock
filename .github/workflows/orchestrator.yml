@@ -1,0 +1,16 @@
+name: Orchestrator (conditional call, like the preflight orchestrator)
+on:
+  workflow_call:
+    inputs:
+      enable:
+        type: boolean
+        default: false
+permissions: {}
+jobs:
+  always:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "orchestrator ran"
+  optional:
+    if: ${{ inputs.enable }}
+    uses: ./.github/workflows/unlisted.yml
