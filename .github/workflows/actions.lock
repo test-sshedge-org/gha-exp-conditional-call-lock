@@ -6,3 +6,4 @@ workflows:
     '.github/workflows/caller.yml': []
     '.github/workflows/direct.yml': []
     '.github/workflows/orchestrator.yml': []
+    '.github/workflows/unlisted.yml': []
