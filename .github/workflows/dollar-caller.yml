@@ -1,0 +1,6 @@
+name: Dollar caller (self-repository $/ call)
+on: workflow_dispatch
+permissions: {}
+jobs:
+  call:
+    uses: $/.github/workflows/dollar-called.yml

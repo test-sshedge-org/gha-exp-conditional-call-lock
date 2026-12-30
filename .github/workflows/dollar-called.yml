@@ -1,0 +1,8 @@
+name: Dollar called
+on: workflow_call
+permissions: {}
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "dollar-called ran"
